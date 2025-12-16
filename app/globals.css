@@ -5,6 +5,18 @@
   --foreground: #171717;
 }
 
+@theme {
+  --text-base: 12.8px;
+  --text-lg: 16px;
+  --text-xl: 19.2px;
+  --text-2xl: 25.6px;
+  --text-3xl: 51.2px;
+
+  --color-gry4: #272727;
+  --color-gry3: #8a8a8a;
+  --color-gry2: #e6e6e6;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -14,13 +26,30 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
+    --background: #000;
     --foreground: #ededed;
   }
+}
+
+@layer utilities {
+  .text-metallic {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(180deg, #ffffff 34.42%, #999999 80.52%);
+  }
+
+  .button-metallic {
+    @apply bg-clip-text text-transparent;
+    background: linear-gradient(180deg, #e6e6e6 27.94%, #808080 100%);
+    color: #000;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Inter, Arial, Helvetica, sans-serif;
 }

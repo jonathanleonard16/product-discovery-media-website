@@ -9,6 +9,7 @@ export function Navbar() {
       </div>
 
       <div id="right">
+        <Link href="/#cta">Join Waitlist</Link>
       </div>
     </aside>
   );

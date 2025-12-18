@@ -8,12 +8,12 @@ export default function HeroSection() {
         Discover Better. Scroll Less.
       </h1>
 
-      <div className="text-center text-lg mt-[30px] font-semibold">
+      <h2 className="text-center text-lg mt-[30px] font-semibold">
         A curated space for product discovery.
         <br />
         No chaotic algorithms, just high-quality releases and the stories behind
         the brands.
-      </div>
+      </h2>
       <div className="flex justify-center relative top-35">
         <span>
           <DoubleArrowDown />

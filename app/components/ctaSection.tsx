@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Button from "./button";
 import Section from "./section";
 
@@ -31,7 +32,9 @@ export default function CTASection() {
           <div>
             Dive into the stories behind the products that define our standard.
           </div>
-          <Button>Explore Blog</Button>
+          <Link href="/blog">
+            <Button>Explore Blog</Button>
+          </Link>
         </div>
       </div>
     </Section>

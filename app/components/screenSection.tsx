@@ -94,7 +94,7 @@ export default function ScreenSection() {
             />
           ))}
         </div>
-        <div id="screen" className="flex-1 flex justify-center">
+        <div id="screen" className="flex-1 flex justify-center select-none">
           <Image src="/pngs/Blue.png" alt="a" width={269.6} height={545.6} />
         </div>
         <div id="description" className="flex-1 relative top-35">

@@ -70,19 +70,19 @@ export default function GlowingSection({
     <Section id="value">
       <div
         id="value-container"
-        className="flex justify-center relative h-2/3"
+        className="flex justify-center relative h-2/3 "
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
       >
         <div
           ref={containerRef}
           id="image-container"
-          className="inline-flex justify-center items-center relative group"
+          className="inline-flex justify-center items-center relative group select-none"
         >
           <Image src={InfiniteImg} alt="i" width={750.8} height={296} />
           <div
             ref={glowRef}
-            className="pointer-events-none absolute inset-0 transition-opacity duration-300 mix-blend-overlay"
+            className="pointer-events-none absolute inset-0 transition-opacity duration-300 mix-blend-overlay "
             style={{
               background: `radial-gradient(300px circle at var(--x, 50%) var(--y, 50%), white, transparent 70%)`,
             }}

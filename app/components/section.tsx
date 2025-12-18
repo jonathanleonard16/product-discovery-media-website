@@ -6,7 +6,7 @@ export default function Section({
   id?: string;
 }) {
   return (
-    <section className="h-screen flex flex-col justify-center" id={id}>
+    <section className="min-h-dvh flex flex-col justify-center" id={id}>
       {children}
     </section>
   );

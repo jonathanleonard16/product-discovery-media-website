@@ -42,6 +42,7 @@ function createHeading(level) {
           href: `#${slug}`,
           key: `link-${slug}`,
           className: "anchor",
+          "aria-label": children,
         }),
       ],
       children,

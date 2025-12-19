@@ -2,7 +2,7 @@ export const mock = [
   {
     slug: "nica",
     title: "NICA: Redefining Adaptive Comfort",
-    summary: "",
+    summary: "Modular couch element NICA is changing living room experience",
     product: {
       name: "NICA Modular Sofa",
       brand: "YVI LIVING",
@@ -41,7 +41,7 @@ FlexLiving's companion app transforms how you interact with your furniture. Trac
   {
     slug: "beestation",
     title: "A Private Cloud That Feels Like a Service",
-    summary: "",
+    summary: "BeeStation Plus for private network storage",
     product: {
       name: "BeeStation Plus",
       brand: "Synology",
@@ -81,7 +81,7 @@ Thanks to the upgraded CPU and memory, the BeeStation Plus 8TB can act as a  med
   {
     slug: "stelvio",
     title: "Rocket Stelvio: Where Commercial Power Meets Barista Precision",
-    summary: "",
+    summary: "Rocket Stelvio for high quality home made coffee",
     product: {
       name: "Stelvio",
       brand: "Rocket",

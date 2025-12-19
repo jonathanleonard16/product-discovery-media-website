@@ -58,6 +58,7 @@ export function ImageCarousel({ post }: { post: Post }) {
               fill
               className="object-cover"
               sizes="(max-width: 2000px) 25vw, 50vw"
+              priority={i === 0}
             />
           </div>
         ))}
@@ -67,7 +68,7 @@ export function ImageCarousel({ post }: { post: Post }) {
         className="absolute bottom-3 left-[50%] -translate-x-[50%] flex flex-row gap-2"
       >
         {post.images.map((image, i) => (
-          <button
+          <span
             onClick={() => scrollToIndex(i)}
             className={`h-[8px] aspect-square rounded-[100px] shadow shadow-gry3 transition ${i === activeIndex ? "bg-white" : "bg-white/50 hover:bg-white/80"}`}
             key={`${image}${i}`}
@@ -80,6 +81,7 @@ export function ImageCarousel({ post }: { post: Post }) {
       >
         <button
           id="prev"
+          aria-label="previous-image"
           className="bg-gry4/20 hover:bg-gry4/50 transition aspect-square h-7 rounded-full flex justify-center items-center pr-[2px]"
           onClick={handlePrev}
         >
@@ -87,6 +89,7 @@ export function ImageCarousel({ post }: { post: Post }) {
         </button>
         <button
           id="next"
+          aria-label="next-image"
           className="bg-gry4/20 hover:bg-gry4/50 transition aspect-square h-7 rounded-full flex justify-center items-center pl-[2px]"
           onClick={handleNext}
         >
